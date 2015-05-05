@@ -1,7 +1,8 @@
 All the translatable text in Vespucci has been concentrated into one file per language called 'strings.xml'.
 
 There are strings elsewhere in Vespucci that would be nice to be translated, but it is currently technically difficult to make them available. The background layer descriptions are one example.
-transifex
+
+## transifex ##
 
 The translations are now managed on transifex: https://www.transifex.com/projects/p/vespucci/
 
