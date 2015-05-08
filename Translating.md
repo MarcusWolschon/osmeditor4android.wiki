@@ -6,4 +6,4 @@ There are strings elsewhere in Vespucci that would be nice to be translated, but
 
 The translations are now managed on [transifex](https://www.transifex.com/projects/p/vespucci/): 
 
-Currently transifex polls the *strings.xml* in the [0.9 branch](https://github.com/MarcusWolschon/osmeditor4android/tree/0.9.6) for changes, once the branch is merged into the [master branch](https://github.com/MarcusWolschon/osmeditor4android/tree/master) that should change to the trunk version. Further automation of pulling the translations off transifex would be nice.
+Currently transifex polls the *strings.xml* in the [0.9 branch](https://github.com/MarcusWolschon/osmeditor4android/tree/0.9.6) for changes, once the branch is merged into the [master branch](https://github.com/MarcusWolschon/osmeditor4android/tree/master) that should change to the master version. Further automation of pulling the translations off transifex would be nice.
