@@ -136,5 +136,5 @@ Vespucci will use OAuth authorization as default for new installs. On your first
 
 #### Conflict resolution ####
 
-Currently vespucci does not have built in conflict resolution capability. However you can export all your changes to a .osc file, open that with JOSM
-and use JOSMs conflict resolution capabilities to resolve the issue.
+vespucci has a built in conflict resolution capability. If you want finer grain control over the resolution process you can export all your changes to a .osc file, open that with JOSM
+and use JOSMs conflict resolution capabilities.
