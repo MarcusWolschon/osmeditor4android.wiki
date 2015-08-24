@@ -22,7 +22,3 @@
 
 ## What is Vespucci NOT? ##
   * a map-view or a routing-application
-
-# Screenshots #
-
-![Vespucci on a tablet with geo-referenced photographs layer enabled.](vespucci-09-screenshot.png)
