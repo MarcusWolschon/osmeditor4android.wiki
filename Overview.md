@@ -22,14 +22,7 @@
 
 ## What is Vespucci NOT? ##
   * a map-view or a routing-application
-  * a full replacement for [JOSM](http://wiki.openstreetmap.org/wiki/JOSM) or the in-browser editors iD and Potlatch2
 
 # Screenshots #
-Vespucci on a tablet with geo-referenced photographs layer enabled.
 
-![http://osmeditor4android.googlecode.com/svn/wiki/vespucci-09-screenshot.png](http://osmeditor4android.googlecode.com/svn/wiki/vespucci-09-screenshot.png)
-
-Further release 0.9 screenshots
-
-|![http://osmeditor4android.googlecode.com/svn/wiki/0.9-screenshots/10-way-operations-small.png](http://osmeditor4android.googlecode.com/svn/wiki/0.9-screenshots/10-way-operations-small.png)|![http://osmeditor4android.googlecode.com/svn/wiki/0.9-screenshots/11-tag-editor-way-small.png](http://osmeditor4android.googlecode.com/svn/wiki/0.9-screenshots/11-tag-editor-way-small.png)|
-|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+![Vespucci on a tablet with geo-referenced photographs layer enabled.](vespucci-09-screenshot.png)
