@@ -12,4 +12,4 @@ Vespucci uses some third-party code libraries. Currently, there are several issu
 
 ## Broken Android Support Library ##
 
-  * http://code.google.com/p/android/issues/detail?id=36502 - use replacement android-support-v4.jar found via link on that page
+  * ABS will not compile with the v4 support library rev. 23! We are in the process of migrating from ABS to AppCompat however this hasn't been completed yet!! If you need to build now, you need a older revision library, likely pre-22.1 (for other compatibility reasons).
